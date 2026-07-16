@@ -1,0 +1,63 @@
+export const categories = [
+  { id: 1, name: 'Chucherías', emoji: '🍬', color: 'bg-rose-100' },
+  { id: 2, name: 'Galletas', emoji: '🍪', color: 'bg-amber-100' },
+  { id: 3, name: 'Confituras', emoji: '🍓', color: 'bg-red-100' },
+  { id: 4, name: 'Chocolates', emoji: '🍫', color: 'bg-amber-200' },
+];
+
+export const products = [
+  {
+    id: 1,
+    name: 'Galletas de mantequilla artesanales',
+    price: 8.50,
+    category: 'Galletas',
+    image: 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500',
+    description: 'Crujientes galletas hechas con mantequilla real y un toque de vainilla.',
+    stock: 25,
+  },
+  {
+    id: 2,
+    name: 'Chocolate negro 70% cacao',
+    price: 5.00,
+    category: 'Chocolates',
+    image: 'https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=500',
+    description: 'Intenso chocolate negro, perfecto para los amantes del cacao puro.',
+    stock: 40,
+  },
+  {
+    id: 3,
+    name: 'Ositos de goma surtidos',
+    price: 3.50,
+    category: 'Chucherías',
+    image: 'https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=500',
+    description: 'Bolsa de 250g con ositos de todos los sabores.',
+    stock: 60,
+  },
+  {
+    id: 4,
+    name: 'Mermelada de fresa casera',
+    price: 6.00,
+    category: 'Confituras',
+    image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500',
+    description: 'Elaborada con fresas frescas y poco azúcar, como la de la abuela.',
+    stock: 15,
+  },
+  {
+    id: 5,
+    name: 'Bombones surtidos premium',
+    price: 12.00,
+    category: 'Chocolates',
+    image: 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=500',
+    description: 'Caja con 12 bombones rellenos de diferentes sabores.',
+    stock: 20,
+  },
+  {
+  id: 6,
+  name: 'Caramelos de miel y limón',
+  price: 2.50,
+  category: 'Chucherías',
+  image: 'https://images.unsplash.com/photo-1575224300306-1b8da36134ec?w=500&q=80',
+  description: 'Caramelos tradicionales suaves para la garganta.',
+  stock: 100,
+},
+];
